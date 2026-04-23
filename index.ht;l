@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta Name -->
+    <meta name="author" content="Blessing Haja Isatu Kabba">
+    <meta name="description" content="Personal profile page of Blessing Haja Isatu Kabba">
+
+    <title>Blessing Haja Isatu Kabba | Profile</title>
+
+    <!-- Style -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #4CAF50;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #333;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Welcome Section -->
+    <header>
+        <h1>Welcome to My Page</h1>
+        <p>I'm Blessing Haja Isatu Kabba</p>
+    </header>
+
+    <!-- Short Bio -->
+    <section>
+        <h2>Short Bio</h2>
+        <p>
+            I am a student at Limkokwing University of Creative Technology in Sierra Leone.
+            I am passionate about digital design, multimedia. 
+            I enjoy creating visual content that communicates ideas and solves real-world problems.
+        </p>
+    </section>
+
+    <!-- Career Goals -->
+    <section>
+        <h2>Career Goals</h2>
+        <p>
+            My goal is to become a professional director.
+            I want to build strong digital brands, create impactful advertising campaigns,
+            and contribute to the creative industry in Sierra Leone.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; Blessing Haja Isatu Kabba | DMAB| Semester 4| 905005336</p>
+    </footer>
+
+</body>
+</html>
