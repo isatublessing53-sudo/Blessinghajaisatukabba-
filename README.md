@@ -26,8 +26,7 @@ I enjoy turning ideas into visual stories and creating designs that communicate 
 ---
 
 ## 🛠️ Skills
-
-- HTML & CSS  
+  
 - Graphic Design  
 - Poster & Campaign Design  
 - Video Production & Editing  
